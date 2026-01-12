@@ -1,0 +1,68 @@
+.table-bg {
+  min-height: 90vh;
+  width: 100%;
+  background: linear-gradient(135deg, #e0f2f1, #ffffff);
+  display: flex;
+  align-items: center;
+}
+
+.users-container {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.users-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #1f2937;
+}
+
+/* Keep Bootstrap table behavior */
+.users-table {
+  margin-bottom: 0;
+}
+
+/* Soft header */
+.users-table thead {
+  background-color: #f9fafb;
+}
+
+.users-table th {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  padding: 14px;
+}
+
+.users-table td {
+  font-size: 14px;
+  color: #4b5563;
+  padding: 14px;
+  vertical-align: middle;
+}
+
+/* Smooth row interaction */
+.users-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.users-table tbody tr:hover {
+  background-color: rgba(99, 102, 241, 0.06);
+}
+
+/* Action buttons */
+.users-table .btn {
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 8px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.users-table .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
